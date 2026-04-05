@@ -30,7 +30,7 @@ pub fn run() {
         .plugin(tauri_plugin_global_shortcut::Builder::new().build())
         .plugin(
             tauri_plugin_sql::Builder::default()
-                .add_migrations("sqlite:hoard_goblin.db", vec![])
+                .add_migrations("sqlite:app.db", vec![])
                 .build(),
         )
         .plugin(plugins::system_tray::init())

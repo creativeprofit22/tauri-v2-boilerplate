@@ -1,12 +1,12 @@
 [package]
-name = "hoard-goblin"
+name = "tauri-v2-boilerplate"
 version = "0.1.0"
-description = "A reference vault and project notebook for developers"
+description = "A Tauri v2 boilerplate"
 authors = ["you"]
 edition = "2021"
 
 [lib]
-name = "hoard_goblin_lib"
+name = "tauri_v2_boilerplate_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

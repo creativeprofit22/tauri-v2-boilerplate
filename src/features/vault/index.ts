@@ -1,1 +1,1 @@
-export type { VaultEntry, AspectTag } from "./types";
+// Vault feature — your primary data collection module.

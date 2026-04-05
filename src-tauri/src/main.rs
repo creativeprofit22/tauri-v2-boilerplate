@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    hoard_goblin_lib::run()
+    tauri_v2_boilerplate_lib::run()
 }

@@ -1,1 +1,1 @@
-export type { Project, Note } from "./types";
+// Notebook feature — your secondary data module.
